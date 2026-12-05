@@ -1,1 +1,1 @@
-FROM gcr.io/kaniko-project/executor:v1.19.2-debug@sha256:899886a2db1c127ff1565d5c7b1e574af1810bbdad048e9850e4f40b5848d79c
+FROM ghcr.io/osscontainertools/kaniko:v1.24.1-debug@sha256:a9a1e844cb6e649f3923a706eca580ad301376f584ab2089b05e33360f4e2dbe
